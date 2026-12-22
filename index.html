@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>DecisionLens · Model interpretation</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 15a11 11 0 1 0 22 0 11 11 0 1 0-22 0M23 23l10 10M9 17l4-5 4 6 4-6"/></svg><b>DecisionLens</b><small>Model interpretation</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><h1>What would change the prediction?</h1><p>Fit a binary logistic model. Move the inputs and watch each feature shift the score.</p>
+<details><summary>Training data and features</summary><div class="line"><label class="grow">Training CSV<input type="file" id="file"></label><label class="grow">Numeric columns, comma separated<input id="features"></label><label>Binary label<input id="target"></label></div>
+<textarea id="csv" aria-label="Training rows"></textarea><button id="fit">Train model</button> <button id="reset" class="quiet">Use example</button></details><div id="output"></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; DecisionLens &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
